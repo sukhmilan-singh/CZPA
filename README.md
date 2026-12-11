@@ -220,6 +220,3 @@ Built by **Sukhmilan Singh**.
 - GitHub: [sukhmilan-singh](https://github.com/sukhmilan-singh)
 - LinkedIn: [sukhmilansingh](https://www.linkedin.com/in/sukhmilansingh/)
 
-## License
-
-Source files carry Apache-2.0 SPDX headers. Add a `LICENSE` file if you want to formalise the licence for the repository.
