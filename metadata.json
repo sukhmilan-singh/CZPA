@@ -1,0 +1,6 @@
+{
+  "name": "CZPA: Academic CGPA & Cutoff Tracker",
+  "description": "CZPA - Offline retro 8-bit academic GPA, loss margin, and grade cutoff tracker with on-device calculation and finals simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
